@@ -17,7 +17,7 @@ export const metadata: Metadata = {
   alternates: { canonical: "./" },
   title: { default: "ParhoAI — Learn AI by building things that run", template: "%s · ParhoAI" },
   description:
-    "Online applied AI engineering programs taught in Urdu and English: an eight-month diploma from zero computer science, a three-month bootcamp for working engineers, and seven focused sprints across computer vision, NLP, LLMs, agents and MLOps.",
+    "Online applied AI engineering programs taught in Urdu and English: a six-month diploma from zero computer science and a three-month bootcamp for people who already code, covering machine learning, computer vision, NLP, LLMs, agents and MLOps.",
   keywords: ["AI course Pakistan","online AI course","machine learning bootcamp Pakistan","AI engineering diploma","computer vision course","LLM course Urdu","MLOps training"],
   openGraph: {
     type: "website", url: "./", siteName: "ParhoAI",

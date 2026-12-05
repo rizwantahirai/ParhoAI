@@ -7,18 +7,18 @@ export default function Programs() {
   return (
     <section id="programs" className="sect scroll-mt-20 bg-paper">
       <div className="wrap">
-        <p className="eyebrow">Three ways in</p>
+        <p className="eyebrow">Two ways in</p>
         <h2 className="h2 mt-4 max-w-[22ch]">Pick the one that matches where you actually are.</h2>
         <p className="lede mt-5 max-w-[60ch]">
           The same destination — an engineer who can build, deploy and defend an AI system.
           What differs is where you start and how much of it you need.
         </p>
 
-        <div className="mt-16 grid gap-6 lg:grid-cols-3">
+        <div className="mt-16 grid gap-6 lg:grid-cols-2">
           {PROGRAMS.map((p, i) => (
             <article key={p.slug}
               className={`flex flex-col rounded-lg border p-7 transition-shadow hover:shadow-[0_2px_28px_-12px_rgba(10,110,92,0.35)]
-                ${i === 1 ? "border-jade bg-jade-soft" : "border-line bg-white"}`}>
+                ${i === 0 ? "border-jade bg-jade-soft" : "border-line bg-white"}`}>
               <p className="eyebrow">{p.kicker}</p>
               <h3 className="h3 mt-3">{p.name}</h3>
               <p className="mt-2.5 text-[15px] leading-relaxed text-slateink">{p.tagline}</p>
@@ -28,7 +28,7 @@ export default function Programs() {
                 <span>{p.sessions}</span>
                 <span>{p.hours}</span>
               </div>
-              <div className="mt-4"><PriceTag program={p.slug as "diploma" | "bootcamp" | "sprints"} /></div>
+              <div className="mt-4"><PriceTag program={p.slug as "diploma" | "bootcamp"} /></div>
 
               <ul className="mt-5 space-y-3">
                 {p.bullets.map(b => (
@@ -43,7 +43,7 @@ export default function Programs() {
                 <span className="font-semibold text-ink">For: </span>{p.audience}
               </p>
 
-              <Link href={`/${p.slug}`} className={`mt-6 ${i === 1 ? "btn-primary" : "btn-ghost"} w-full`}>
+              <Link href={`/${p.slug}`} className={`mt-6 ${i === 0 ? "btn-primary" : "btn-ghost"} w-full`}>
                 {p.cta}
               </Link>
             </article>

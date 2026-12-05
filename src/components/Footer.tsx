@@ -17,9 +17,8 @@ export default function Footer() {
         <div>
           <h3 className="eyebrow-l">Programs</h3>
           <ul className="mt-4 space-y-2.5 text-sm text-white/70">
-            <li><Link href="/diploma" className="hover:text-jade-bright">Diploma — 8 months</Link></li>
+            <li><Link href="/diploma" className="hover:text-jade-bright">Diploma — 6 months</Link></li>
             <li><Link href="/bootcamp" className="hover:text-jade-bright">Bootcamp — 3 months</Link></li>
-            <li><Link href="/sprints" className="hover:text-jade-bright">Sprints — 3–5 weeks</Link></li>
             <li><Link href="/instructors" className="hover:text-jade-bright">Instructors</Link></li>
             <li><Link href="/python" className="hover:text-jade-bright">Free Python course</Link></li>
           </ul>

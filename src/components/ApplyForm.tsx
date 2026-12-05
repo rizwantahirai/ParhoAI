@@ -3,9 +3,8 @@ import { useEffect, useRef, useState } from "react";
 import { submitApplication, isConfigured, type Application } from "@/lib/form";
 
 const PROGRAMS = [
-  "Diploma — 8 months, from zero",
+  "Diploma — 6 months, from zero",
   "Bootcamp — 3 months, I already code",
-  "A single sprint",
   "Not sure — help me choose",
 ];
 

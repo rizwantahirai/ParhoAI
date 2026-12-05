@@ -6,8 +6,8 @@ import { WA_LINK, WA_DISPLAY, WaIcon } from "@/components/WhatsApp";
 
 export const metadata: Metadata = {
   title: "Apply",
-  description: "Apply for the next ParhoAI cohort — diploma, bootcamp or a single sprint. Ten minutes, and we reply within three working days.",
-  openGraph: { url: "/apply", title: "Apply", description: "Apply for the next ParhoAI cohort — diploma, bootcamp or a single sprint. Ten minutes, and we reply within three working days." },
+  description: "Apply for the next ParhoAI cohort — the diploma or the bootcamp. Ten minutes, and we reply within three working days.",
+  openGraph: { url: "/apply", title: "Apply", description: "Apply for the next ParhoAI cohort — the diploma or the bootcamp. Ten minutes, and we reply within three working days." },
 };
 
 export default function Apply() {
@@ -36,7 +36,7 @@ export default function Apply() {
             {[
               { h: "What happens next", b: "We read every application. If it looks like a fit you get a short take-home and a fifteen-minute call. No whiteboard interviews." },
               { h: "If you are not ready", b: "We will say so plainly, and tell you which program is right and what to learn first. That is a more useful answer than a place you would struggle in." },
-              { h: "Payment", b: "Monthly instalments for the diploma. The bootcamp and sprints are paid upfront. Nothing is due until you have a confirmed place." },
+              { h: "Payment", b: "Monthly instalments for the diploma. The bootcamp is paid upfront. Nothing is due until you have a confirmed place." },
             ].map(c => (
               <div key={c.h} className="border-l-2 border-jade pl-5">
                 <h2 className="eyebrow">{c.h}</h2>

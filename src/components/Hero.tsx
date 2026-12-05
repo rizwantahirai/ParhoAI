@@ -1,7 +1,7 @@
 import Link from "next/link";
 
 const STATS = [
-  { n: "140", l: "Sessions in the diploma" },
+  { n: "104", l: "Sessions in the diploma" },
   { n: "9+1", l: "Projects and a capstone" },
   { n: "15", l: "Industry capstone briefs" },
   { n: "Urdu + English", l: "Language of instruction" },

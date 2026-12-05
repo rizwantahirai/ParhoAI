@@ -5,9 +5,8 @@ import { useEffect, useState } from "react";
 import Logo from "./Logo";
 
 const LINKS = [
-  { href: "/diploma",  label: "Diploma",  meta: "8 months · from zero" },
+  { href: "/diploma",  label: "Diploma",  meta: "6 months · from zero" },
   { href: "/bootcamp", label: "Bootcamp", meta: "3 months · engineers" },
-  { href: "/sprints",  label: "Sprints",  meta: "3–5 weeks · one subject" },
   { href: "/instructors", label: "Instructors", meta: "Who teaches, and what they ship" },
   { href: "/python", label: "Free Python", meta: "50 levels · one a day" },
 ];

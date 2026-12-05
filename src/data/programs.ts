@@ -7,12 +7,12 @@ export type Program = {
 export const PROGRAMS: Program[] = [
   {
     slug: "diploma", kicker: "Start from zero", name: "Applied AI Engineering Diploma",
-    tagline: "No computer science background required. Eight months to a shipping engineer.",
-    duration: "8 months", sessions: "140 sessions", hours: "210 contact hours",
+    tagline: "No computer science background required. Six months to a shipping engineer.",
+    duration: "6 months", sessions: "104 sessions", hours: "156 contact hours",
     audience: "Anyone who can use a computer and read English technical text.",
     bullets: [
-      "Starts at the terminal — Linux, Git and Python from nothing",
-      "Ten modules through ML, computer vision, NLP, agents and MLOps",
+      "Months 1–3: Linux, Git, Python, data and machine learning from nothing",
+      "Months 4–6: you join the bootcamp class for CV, NLP, agents and MLOps",
       "Nine projects and a deployed capstone, all public on GitHub",
       "Progression gates so nobody is carried into a module they cannot survive",
     ],
@@ -31,29 +31,6 @@ export const PROGRAMS: Program[] = [
     ],
     cta: "See the bootcamp",
   },
-  {
-    slug: "sprints", kicker: "One subject", name: "Sprints",
-    tagline: "Short, focused courses. Take the one you need, not the eight months around it.",
-    duration: "3–5 weeks", sessions: "6–10 sessions", hours: "9–15 hours",
-    audience: "Engineers who need one capability, quickly, to production standard.",
-    bullets: [
-      "Seven sprints — Production ML, PyTorch, CV, NLP, RAG, Agents, MLOps",
-      "RAG and Agents need no deep learning at all",
-      "One project per sprint, on your GitHub",
-      "Credit transfers — finish all seven and you have done the bootcamp",
-    ],
-    cta: "Browse the sprints",
-  },
-];
-
-export const SPRINTS = [
-  { code: "PML", name: "Production ML", weeks: "3 weeks", h: "9 hrs", need: "Python · pandas · basic ML" },
-  { code: "DLP", name: "Deep Learning with PyTorch", weeks: "4 weeks", h: "12 hrs", need: "Python · NumPy · linear algebra" },
-  { code: "CV",  name: "Computer Vision", weeks: "5 weeks", h: "15 hrs", need: "PyTorch basics · GPU access" },
-  { code: "NLP", name: "NLP and Transformers", weeks: "4 weeks", h: "10.5 hrs", need: "PyTorch basics · GPU access" },
-  { code: "RAG", name: "RAG in Production", weeks: "3 weeks", h: "10.5 hrs", need: "Python · REST APIs · no DL needed" },
-  { code: "AGT", name: "AI Agents and Tool Use", weeks: "3 weeks", h: "9 hrs", need: "Python · async · no DL needed" },
-  { code: "OPS", name: "MLOps and LLMOps", weeks: "4 weeks", h: "12 hrs", need: "Git · CLI · a model to deploy" },
 ];
 
 export const BUILDS = [
@@ -66,10 +43,10 @@ export const BUILDS = [
 ];
 
 export const FAQS = [
-  { q: "How much does it cost?", a: "Launch prices for the first cohort: the diploma is PKR 60,000 (regularly 75,000), or PKR 8,000 a month for eight months. The bootcamp is PKR 24,000 (regularly 30,000). Each sprint is PKR 3,500 (regularly 5,000). Applying is free, and the Python for AI/ML course on this site is free for everyone." },
+  { q: "How much does it cost?", a: "Launch prices for the first cohort: the diploma is PKR 48,000 (regularly 60,000), or PKR 8,000 a month for six months. The bootcamp is PKR 24,000 (regularly 30,000). Applying is free, and the Python for AI/ML course on this site is free for everyone." },
   { q: "How and when do I pay?", a: "Only after you are accepted. The next cohort starts on Friday 1 January 2027 (applications are open until Thursday 31 December). Apply first; if the program is the right fit, we send your acceptance with the payment details. You never pay for a program we think you are not ready for." },
   { q: "Is it online?", a: "Yes. Every program is taught online, so you can join from anywhere in Pakistan or abroad. You need a laptop and a stable internet connection; the GPU work runs in the cloud, so you do not need an expensive machine." },
-  { q: "Do I need a computer science degree?", a: "No. The eight-month diploma starts at the terminal and assumes nothing. The three-month bootcamp does assume you already program — entry is assessed, and if you are not there yet we will tell you and point you at the diploma." },
+  { q: "Do I need a computer science degree?", a: "No. The six-month diploma starts at the terminal and assumes nothing. The three-month bootcamp does assume you already program — entry is assessed, and if you are not there yet we will tell you and point you at the diploma." },
   { q: "What language are classes taught in?", a: "Urdu and English, mixed the way engineers in Pakistan actually work. Explanation and discussion happen in whichever makes the idea land fastest. All material, code, documentation and assignments are in English, because that is the language the job is in — and every technical term is taught in English from day one." },
   { q: "How much time does this take outside class?", a: "Six to eight hours a week for the diploma, eight to ten for the bootcamp. This is not optional. A student who does only the contact hours will finish the course and struggle in interviews — we say this before you enrol, not after." },
   { q: "Do I need a GPU?", a: "Not to start. Colab's free tier covers most of the teaching. The computer vision and fine-tuning modules need more, and we tell you exactly what to budget before those modules begin." },
@@ -135,10 +112,9 @@ export const INSTRUCTORS: Instructor[] = [
   },
 ];
 
-export type Download = { slug: "diploma" | "bootcamp" | "sprints"; label: string; file: string; pages: number; size: string };
+export type Download = { slug: "diploma" | "bootcamp"; label: string; file: string; pages: number; size: string };
 /** Curriculum PDFs served from /public/downloads. Keep in sync with parhoai/curriculum. */
 export const DOWNLOADS: Download[] = [
   { slug: "diploma",  label: "Diploma outline",  file: "/downloads/ParhoAI-Diploma-Outline.pdf",  pages: 23, size: "1.0 MB" },
   { slug: "bootcamp", label: "Bootcamp outline", file: "/downloads/ParhoAI-Bootcamp-Outline.pdf", pages: 16, size: "0.9 MB" },
-  { slug: "sprints",  label: "Sprints catalogue", file: "/downloads/ParhoAI-Sprints.pdf",          pages: 16, size: "0.8 MB" },
 ];

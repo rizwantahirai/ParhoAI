@@ -37,6 +37,10 @@ const securityHeaders = [
 const nextConfig = {
   reactStrictMode: true,
   poweredByHeader: false,
+  async redirects() {
+    // Sprints were discontinued in Dec 2026; keep old links and search results working.
+    return [{ source: "/sprints", destination: "/bootcamp", permanent: true }];
+  },
   async headers() {
     return [{ source: "/:path*", headers: securityHeaders }];
   },
