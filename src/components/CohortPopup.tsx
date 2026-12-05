@@ -94,8 +94,7 @@ export default function CohortPopup() {
           </div>
 
           <p className="mt-4 text-sm text-white/60">
-            Diploma <span className="font-semibold text-white">{pkr(PRICES.diploma.monthly!.amount)}/month</span> for {PRICES.diploma.monthly!.months} months · Bootcamp{" "}
-            <span className="font-semibold text-white">{pkr(PRICES.bootcamp.launch)}</span>. Launch prices; pay only after you are accepted.
+            Every program <span className="font-semibold text-white">{pkr(PRICES.diploma.monthly!.amount)}/month</span>: diploma {PRICES.diploma.monthly!.months} months, bootcamp {PRICES.bootcamp.monthly!.months} months. Launch prices; pay only after you are accepted.
           </p>
 
           <div className="mt-6 flex flex-col gap-3 sm:flex-row">

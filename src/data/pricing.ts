@@ -3,7 +3,7 @@ export type Price = { list: number; launch: number; unit?: string; monthly?: { m
 
 export const PRICES: Record<"diploma" | "bootcamp", Price> = {
   diploma:  { list: 60000, launch: 48000, monthly: { months: 6, amount: 8000 } },
-  bootcamp: { list: 30000, launch: 24000 },
+  bootcamp: { list: 30000, launch: 24000, monthly: { months: 3, amount: 8000 } },
 };
 
 export const PRICE_NOTE = "Launch price for the first cohort. You pay only after you are accepted.";
