@@ -1,21 +1,21 @@
 import type { Metadata } from "next";
-import InstructorCarousel from "@/components/InstructorCarousel";
+import InstructorGrid from "@/components/InstructorGrid";
 import PageHead from "@/components/PageHead";
 import CtaBand from "@/components/CtaBand";
 import { INSTRUCTORS } from "@/data/programs";
 
 export const metadata: Metadata = {
   title: "Instructors",
-  description: "The engineers who teach at ParhoAI — thirty-three years of shipped computer vision, machine learning and production systems between them.",
-  openGraph: { url: "/instructors", title: "Instructors", description: "The engineers who teach at ParhoAI — thirty-three years of shipped computer vision, machine learning and production systems between them." },
+  description: "The engineers who teach at ParhoAI — a collective 33+ years of industry experience in computer vision, machine learning and production systems.",
+  openGraph: { url: "/instructors", title: "Instructors", description: "The engineers who teach at ParhoAI — a collective 33+ years of industry experience in computer vision, machine learning and production systems." },
 };
 
 export default function Instructors() {
   return (
     <>
       <PageHead kicker="Who teaches" title="Instructors"
-        lede="Practising engineers, not career trainers. More than thirty-three years between them of computer vision, machine learning and production systems that other people depend on."
-        meta={[{k:"Instructors",v:"6"},{k:"Years combined",v:"33+"},{k:"Language",v:"Urdu + English"}]} />
+        lede="Practising engineers with university degrees, not career trainers. A collective 33+ years of industry experience in computer vision, machine learning and production systems that other people depend on."
+        meta={[{k:"Instructors",v:"6"},{k:"Collective experience",v:"33+ years"},{k:"Language",v:"Urdu + English"}]} />
 
       <section className="py-20 sm:py-28">
         <div className="wrap">
@@ -27,7 +27,7 @@ export default function Instructors() {
           </p>
 
           <div className="mt-14">
-            <InstructorCarousel people={INSTRUCTORS} />
+            <InstructorGrid people={INSTRUCTORS} />
           </div>
         </div>
       </section>

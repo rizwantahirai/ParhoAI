@@ -1,9 +1,9 @@
 import Link from "next/link";
 
 const STATS = [
-  { n: "104", l: "Sessions in the diploma" },
+  { n: "33+", l: "Years of collective industry experience" },
+  { n: "3", l: "Instructors with master’s degrees" },
   { n: "9+1", l: "Projects and a capstone" },
-  { n: "15", l: "Industry capstone briefs" },
   { n: "Urdu + English", l: "Language of instruction" },
 ];
 
@@ -22,8 +22,9 @@ export default function Hero() {
           your GitHub — from zero computer science, or in three months if you already code.
         </p>
         <p className="mt-5 max-w-[52ch] animate-rise border-l-2 border-jade-bright pl-4 text-white/85 [animation-delay:150ms]">
-          Taught by engineers who studied AI and computer science at university, up to master&rsquo;s
-          level, and build AI systems in industry every day.
+          <span className="font-semibold text-white">Learn from instructors who have both:</span> university degrees
+          up to master&rsquo;s level (LUMS, FAST, UMT) and a collective 33+ years of
+          industry experience building AI and software.
         </p>
         <div className="mt-11 flex animate-rise flex-col gap-3 sm:flex-row [animation-delay:180ms]">
           <Link href="/apply" className="btn-bright">Apply for the next cohort</Link>

@@ -1,10 +1,10 @@
 const POINTS = [
-  { n: "01", t: "Projects, not playlists",
+  { n: "01", t: "Taught by people who studied it and do it",
+    d: "Your instructors hold engineering and computer-science degrees, three at master’s level, and build AI and software for real companies every day. Theory from people who studied it; practice from people who ship it." },
+  { n: "02", t: "Projects, not playlists",
     d: "Every module ends in something deployed and public. Nine of them by the end of the diploma. The portfolio is the qualification — the certificate is a formality." },
-  { n: "02", t: "Real data, mess included",
+  { n: "03", t: "Real data, mess included",
     d: "No Titanic. No Iris. Datasets with missing values, leakage traps and lies in them, because that is what you will be handed on day one of a job." },
-  { n: "03", t: "We publish what we do not teach",
-    d: "Backpropagation derivations, foundation models from scratch, Kubernetes. A course that claims everything teaches nothing." },
   { n: "04", t: "Entry is assessed, honestly",
     d: "If you are not ready for the bootcamp we say so and point you at the diploma. Carrying an unprepared student hurts them and slows the cohort." },
 ];

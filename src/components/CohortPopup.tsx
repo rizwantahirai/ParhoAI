@@ -73,7 +73,7 @@ export default function CohortPopup() {
             Next cohort starts {COHORT.starts}
           </h2>
           <p className="mt-3 text-[1.02rem] leading-relaxed text-white/75">
-            Online classes in Urdu and English. You build real AI projects for your GitHub.
+            Learn from instructors with master’s degrees and a collective 33+ years of industry experience. Online, in Urdu and English, building real AI projects for your GitHub.
           </p>
 
           <div className="mt-5 grid grid-cols-3 gap-2 text-center">

@@ -1,6 +1,8 @@
 import Hero from "@/components/Hero";
 import Credibility from "@/components/Credibility";
 import Programs from "@/components/Programs";
+import { MeetInstructors } from "@/components/InstructorGrid";
+import { INSTRUCTORS } from "@/data/programs";
 import FreePython from "@/components/FreePython";
 import Difference from "@/components/Difference";
 import Builds from "@/components/Builds";
@@ -12,6 +14,7 @@ export default function Home() {
     <>
       <Hero />
       <Credibility />
+      <MeetInstructors people={INSTRUCTORS} />
       <Programs />
       <FreePython />
       <Difference />
