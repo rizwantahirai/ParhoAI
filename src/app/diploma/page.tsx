@@ -25,7 +25,7 @@ const FOUNDATION: Mod[] = [
     topics: ["Math for ML","scikit-learn","Gradient boosting","Evaluation","Data leakage"], project: "End-to-end machine learning" },
 ];
 
-/** Months 4–6: the bootcamp's six modules, taught in the same class as the bootcamp cohort. */
+/** Months 4–6: the specialisation stage. */
 const ADVANCED: Mod[] = [
   { n: "05", title: "Production-grade ML", sub: "What separates a model that ships from one that does not.", sessions: "6 sessions",
     topics: ["Cost-based thresholds","Calibration","Leakage audits","Optuna","SHAP"], project: "A model that would survive review" },
@@ -45,7 +45,7 @@ export default function Diploma() {
   return (
     <>
       <PageHead kicker="6 months · start from zero" title="Applied AI Engineering Diploma"
-        lede="No computer science background required. Three months of foundations, then three months in the bootcamp class: 104 sessions from the terminal to a deployed agentic system, with nine projects and a capstone."
+        lede="No computer science background required. Three months of foundations, then three months of specialisation: 104 sessions from the terminal to a deployed agentic system, with nine projects and a capstone."
         price={<PriceTag program="diploma" dark note />}
         meta={[{k:"Next cohort",v:COHORT.startsShort},{k:"Duration",v:"6 months"},{k:"Sessions",v:"104"},{k:"Contact hours",v:"156"},{k:"Modules",v:"10"},{k:"Projects",v:"9 + 1"}]}
         actions={<>
@@ -77,14 +77,14 @@ export default function Diploma() {
             <span className="font-mono text-xs font-bold uppercase tracking-[0.12em] text-jade">Months 1–3</span>
             <h3 className="h3">Foundation stage · 52 sessions</h3>
           </div>
-          <p className="mt-3 max-w-[64ch] text-[15px] leading-relaxed text-slateink">Diploma students only. Everything the bootcamp assumes you already know: the terminal, Git, Python, data, APIs and classical machine learning.</p>
+          <p className="mt-3 max-w-[64ch] text-[15px] leading-relaxed text-slateink">From nothing to a working machine learning pipeline: the terminal, Git, Python, data, APIs and classical machine learning.</p>
           <ModuleList mods={FOUNDATION} />
 
           <div className="mt-16 flex items-baseline gap-4 border-b border-line pb-3">
             <span className="font-mono text-xs font-bold uppercase tracking-[0.12em] text-jade">Months 4–6</span>
-            <h3 className="h3">Bootcamp stage · 52 sessions</h3>
+            <h3 className="h3">Specialisation stage · 52 sessions</h3>
           </div>
-          <p className="mt-3 max-w-[64ch] text-[15px] leading-relaxed text-slateink">You join the <Link href="/bootcamp" className="font-semibold text-jade underline-offset-2 hover:underline">bootcamp</Link> class and learn alongside engineers who already code, through deep learning, computer vision, NLP, agents and production.</p>
+          <p className="mt-3 max-w-[64ch] text-[15px] leading-relaxed text-slateink">With the foundations in place: deep learning, computer vision, NLP, agentic AI and taking systems to production, ending with a deployed capstone.</p>
           <ModuleList mods={ADVANCED} />
           <DownloadNote slug="diploma" what="Full session-by-session outline, all 104 sessions, with every project brief." />
         </div>

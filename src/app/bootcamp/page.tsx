@@ -65,7 +65,7 @@ export default function Bootcamp() {
               <span className="font-semibold text-ink">Entry is assessed.</span>{" "}
               A short take-home and a fifteen-minute call before a place is confirmed. Admitting
               someone who does not meet the bar wastes their money and slows the cohort — if you
-              are not there yet, the six-month diploma is the right route: its first three months teach exactly these, then you join this class.
+              are not there yet, the six-month diploma is the right route.
             </p>
           </div>
         </div>

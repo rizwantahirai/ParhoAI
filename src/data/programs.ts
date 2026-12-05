@@ -12,7 +12,7 @@ export const PROGRAMS: Program[] = [
     audience: "Anyone who can use a computer and read English technical text.",
     bullets: [
       "Months 1–3: Linux, Git, Python, data and machine learning from nothing",
-      "Months 4–6: you join the bootcamp class for CV, NLP, agents and MLOps",
+      "Months 4–6: deep learning, computer vision, NLP, agents and MLOps",
       "Nine projects and a deployed capstone, all public on GitHub",
       "Progression gates so nobody is carried into a module they cannot survive",
     ],

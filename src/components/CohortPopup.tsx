@@ -5,7 +5,8 @@ import { useEffect, useRef, useState } from "react";
 import { COHORT, PRICES, pkr } from "@/data/pricing";
 import { WA_LINK, WaIcon } from "./WhatsApp";
 
-const KEY = "parhoai-cohort-popup-closed";
+/** Module-level: resets on every full page load, survives in-app navigation. */
+let shownThisLoad = false;
 
 /** Whole days left to apply, counted against the end of applyByISO in Pakistan time (UTC+5). */
 function daysLeft(): number {
@@ -15,8 +16,8 @@ function daysLeft(): number {
 
 /**
  * Next-cohort announcement shown when a visitor opens the site.
- * Closes with the × in the corner, the Escape key or a click outside, and stays
- * closed for the rest of that visit (sessionStorage), so it never follows them page to page.
+ * Shows every time the site is opened or refreshed, once per page load, so it does not
+ * reappear on every click between pages. Closes with the × in the corner, Escape or a click outside.
  * Not shown on /apply, where it would only get in the way, or after applications close.
  */
 export default function CohortPopup() {
@@ -29,11 +30,9 @@ export default function CohortPopup() {
     if (path?.startsWith("/apply")) return;
     const d = daysLeft();
     if (d < 1) return;
-    let closed = false;
-    try { closed = sessionStorage.getItem(KEY) === "1"; } catch { /* storage blocked: show it */ }
-    if (closed) return;
+    if (shownThisLoad) return;
     setDays(d);
-    const t = setTimeout(() => setOpen(true), 900);
+    const t = setTimeout(() => { shownThisLoad = true; setOpen(true); }, 900);
     return () => clearTimeout(t);
   }, [path]);
 
@@ -47,7 +46,6 @@ export default function CohortPopup() {
 
   function close() {
     setOpen(false);
-    try { sessionStorage.setItem(KEY, "1"); } catch {}
   }
 
   if (!open) return null;
