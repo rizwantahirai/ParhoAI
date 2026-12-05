@@ -14,7 +14,7 @@ export function DownloadButton({ slug, dark = true }: { slug: Download["slug"]; 
   return (
     <a href={d.file} target="_blank" rel="noopener" className={dark ? "btn-ghost-dark" : "btn-ghost"} data-download={d.slug}>
       <Icon />
-      <span>Download the outline <span className="opacity-60">· PDF · {d.pages} pages</span></span>
+      <span>Download the outline <span className="opacity-60">· PDF</span></span>
     </a>
   );
 }
@@ -27,13 +27,12 @@ export function DownloadNote({ slug, what }: { slug: Download["slug"]; what: str
       {what}{" "}
       <a href={d.file} target="_blank" rel="noopener" className="font-semibold text-jade underline underline-offset-2">
         Download the PDF
-      </a>{" "}
-      <span className="text-slateink-light">({d.pages} pages).</span>
+      </a>.
     </p>
   );
 }
 
-/** Row of all three PDFs, used on the homepage under the program cards. */
+/** Row of all PDFs, used on the homepage under the program cards. */
 export function DownloadRow() {
   return (
     <div className="mt-10 flex flex-col gap-4 rounded-lg border border-line bg-white px-6 py-5 sm:flex-row sm:items-center sm:justify-between">
@@ -45,7 +44,6 @@ export function DownloadRow() {
           <li key={d.slug}>
             <a href={d.file} target="_blank" rel="noopener" className="inline-flex min-h-9 items-center gap-1.5 text-sm font-semibold text-jade hover:text-jade-dark">
               <Icon className="h-3.5 w-3.5" />{d.label}
-              <span className="font-mono text-[11px] font-normal text-slateink-light">{d.pages} pp</span>
             </a>
           </li>
         ))}
