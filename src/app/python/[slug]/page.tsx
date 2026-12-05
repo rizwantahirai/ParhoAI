@@ -11,15 +11,17 @@ export function generateStaticParams() { return LEVELS.map(l => ({ slug: l.slug 
 const load = (slug: string): Episode =>
   JSON.parse(fs.readFileSync(path.join(process.cwd(), "src/content/python", `${slug}.json`), "utf8"));
 
-export function generateMetadata({ params }: { params: { slug: string } }): Metadata {
-  const l = LEVELS.find(x => x.slug === params.slug)!;
+export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }): Promise<Metadata> {
+  const { slug } = await params;
+  const l = LEVELS.find(x => x.slug === slug)!;
   const title = `Python Level ${l.level}: ${l.title} · free interactive lesson`;
   const description = `Learn ${l.title} in Python: a 35-second reel, runnable examples, a quiz and a free cheat sheet. Level ${l.level} of 50 in ParhoAI's free Python for AI/ML course.`;
   return { title, description, openGraph: { url: `/python/${l.slug}`, title, description, images: [`/python/poster/${l.slug}.jpg`] } };
 }
 
-export default function LessonPage({ params }: { params: { slug: string } }) {
-  const i = LEVELS.findIndex(x => x.slug === params.slug);
+export default async function LessonPage({ params }: { params: Promise<{ slug: string }> }) {
+  const { slug } = await params;
+  const i = LEVELS.findIndex(x => x.slug === slug);
   const prev = LEVELS[i - 1], next = LEVELS[i + 1];
   return (
     <>
@@ -32,7 +34,7 @@ export default function LessonPage({ params }: { params: { slug: string } }) {
         </div>
       </section>
       <section className="py-12 sm:py-16"><div className="wrap">
-        <Lesson ep={load(params.slug)} slug={params.slug}
+        <Lesson ep={load(slug)} slug={slug}
           prev={prev && { slug: prev.slug, title: prev.title }} next={next && { slug: next.slug, title: next.title }} />
       </div></section>
     </>

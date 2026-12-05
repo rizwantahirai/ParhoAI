@@ -1,7 +1,7 @@
 import Link from "next/link";
 import type { Metadata } from "next";
 import PageHead from "@/components/PageHead";
-import { COHORT } from "@/data/pricing";
+import { COHORT, PRICES } from "@/data/pricing";
 import PriceTag from "@/components/PriceTag";
 import { DownloadButton, DownloadNote } from "@/components/DownloadPdf";
 import CtaBand from "@/components/CtaBand";
@@ -76,7 +76,7 @@ OPS              needs a trained model of your own, from anywhere`}</pre>
                     <p className="mt-1 font-serif text-[15px] italic text-slateink">{sp.tag}</p>
                   </div>
                   <div className="flex gap-4 font-mono text-xs uppercase tracking-[0.08em] text-slateink-light sm:flex-col sm:gap-1 sm:text-right">
-                    <span>{sp.s}</span><span>{sp.h}</span><span>{sp.w}</span><span className="font-semibold text-jade">PKR 3,500 <s className="font-normal text-slateink-faint">5,000</s></span>
+                    <span>{sp.s}</span><span>{sp.h}</span><span>{sp.w}</span><span className="font-semibold text-jade">PKR {PRICES.sprints.launch.toLocaleString("en-US")} <s className="font-normal text-slateink-faint">{PRICES.sprints.list.toLocaleString("en-US")}</s></span>
                   </div>
                 </div>
                 <div className="grid gap-6 px-6 py-6 sm:px-7 lg:grid-cols-2">

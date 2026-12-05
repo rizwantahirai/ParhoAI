@@ -14,7 +14,7 @@ export default function PriceTag({ program, dark = false, note = false }: { prog
       </div>
       {p.monthly && (
         <p className={`mt-1.5 text-sm ${dark ? "text-white/70" : "text-slateink"}`}>
-          or <b>{pkr(p.monthly.amount)}/month</b> for {p.monthly.months} months
+          or <b>{pkr(p.monthly.amount)}/month</b> for {p.monthly.months} months ({pkr(p.monthly.amount * p.monthly.months)} in total)
         </p>
       )}
       {note && <p className={`mt-1.5 text-xs ${dark ? "text-white/45" : "text-slateink-light"}`}>{PRICE_NOTE}</p>}

@@ -1,6 +1,6 @@
 "use client";
 import Link from "next/link";
-import { useEffect, useMemo, useState } from "react";
+import { useEffect, useMemo, useState, type JSX } from "react";
 import { isDone, setDone } from "@/lib/progress";
 
 /* An interactive lesson built from the same episode.json that drives the reel. */

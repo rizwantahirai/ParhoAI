@@ -20,7 +20,7 @@ export default function Instructors() {
       <section className="py-20 sm:py-28">
         <div className="wrap">
           <p className="lede max-w-[64ch]">
-            Everyone who teaches here builds computer-vision and AI systems for a living.
+            Everyone who teaches here builds production software and AI systems for a living.
             The curriculum is the work, taught by people still doing it — which is why there
             are modules on tracking, RTSP streams and drift monitoring at all. Those are the
             things that break in production, and you only learn them by having them break on you.

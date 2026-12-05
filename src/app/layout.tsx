@@ -4,6 +4,7 @@ import "./globals.css";
 import Nav from "@/components/Nav";
 import Footer from "@/components/Footer";
 import { WhatsAppFloat } from "@/components/WhatsApp";
+import CohortPopup from "@/components/CohortPopup";
 
 const serif = Newsreader({ subsets: ["latin"], weight: ["400","500","600","700"], variable: "--font-serif", display: "swap", adjustFontFallback: false });
 const sans  = Source_Sans_3({ subsets: ["latin"], weight: ["300","400","500","600","700"], variable: "--font-sans", display: "swap" });
@@ -38,6 +39,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <main id="main">{children}</main>
         <Footer />
         <WhatsAppFloat />
+        <CohortPopup />
       </body>
     </html>
   );

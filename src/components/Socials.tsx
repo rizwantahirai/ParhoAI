@@ -1,3 +1,4 @@
+import type { JSX } from "react";
 import { ACTIVE_SOCIAL } from "@/data/social";
 
 const ICON: Record<string, JSX.Element> = {
