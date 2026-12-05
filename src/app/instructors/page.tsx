@@ -15,7 +15,7 @@ export default function Instructors() {
     <>
       <PageHead kicker="Who teaches" title="Instructors"
         lede="Practising engineers, not career trainers. More than thirty-three years between them of computer vision, machine learning and production systems that other people depend on."
-        meta={[{k:"Instructors",v:"6"},{k:"Years combined",v:"33+"},{k:"Cohort size",v:"25 max"}]} />
+        meta={[{k:"Instructors",v:"6"},{k:"Years combined",v:"33+"},{k:"Language",v:"Urdu + English"}]} />
 
       <section className="py-20 sm:py-28">
         <div className="wrap">

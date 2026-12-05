@@ -2,7 +2,7 @@
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
-import { COHORT, PRICES, pkr } from "@/data/pricing";
+import { COHORT, PRICES } from "@/data/pricing";
 import { WA_LINK, WaIcon } from "./WhatsApp";
 
 /** Module-level: resets on every full page load, survives in-app navigation. */
@@ -73,7 +73,7 @@ export default function CohortPopup() {
             Next cohort starts {COHORT.starts}
           </h2>
           <p className="mt-3 text-[1.02rem] leading-relaxed text-white/75">
-            Online classes in Urdu and English. You build real AI projects for your GitHub, in a cohort of at most 25 students.
+            Online classes in Urdu and English. You build real AI projects for your GitHub.
           </p>
 
           <div className="mt-5 grid grid-cols-3 gap-2 text-center">
@@ -82,8 +82,8 @@ export default function CohortPopup() {
               <div className="mt-0.5 font-mono text-[10px] uppercase tracking-[0.08em] text-white/55">{days === 1 ? "day left" : "days left"}</div>
             </div>
             <div className="rounded-lg bg-white/[0.06] px-2 py-3">
-              <div className="font-serif text-2xl font-semibold">25</div>
-              <div className="mt-0.5 font-mono text-[10px] uppercase tracking-[0.08em] text-white/55">seats max</div>
+              <div className="font-serif text-2xl font-semibold">8,000</div>
+              <div className="mt-0.5 font-mono text-[10px] uppercase tracking-[0.08em] text-white/55">PKR / month</div>
             </div>
             <div className="rounded-lg bg-white/[0.06] px-2 py-3">
               <div className="font-serif text-2xl font-semibold">Free</div>
@@ -92,7 +92,7 @@ export default function CohortPopup() {
           </div>
 
           <p className="mt-4 text-sm text-white/60">
-            Every program <span className="font-semibold text-white">{pkr(PRICES.diploma.monthly!.amount)}/month</span>: diploma {PRICES.diploma.monthly!.months} months, bootcamp {PRICES.bootcamp.monthly!.months} months. Launch prices; pay only after you are accepted.
+            Diploma {PRICES.diploma.monthly!.months} months · Bootcamp {PRICES.bootcamp.monthly!.months} months. <span className="font-semibold text-white">Launch prices end with this cohort.</span> Pay only after you are accepted.
           </p>
 
           <div className="mt-6 flex flex-col gap-3 sm:flex-row">
