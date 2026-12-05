@@ -23,7 +23,7 @@ const MODS: Mod[] = [
   { n: "04", title: "NLP and Transformers", sub: "Text, embeddings, fine-tuning.", sessions: "7 sessions",
     topics: ["Tokenization","Attention","Hugging Face","Fine-tuning","LoRA & QLoRA"], project: "A fine-tuned language model" },
   { n: "05", title: "Agentic AI and LLMs", sub: "RAG, tools, agents, guardrails.", sessions: "12 sessions",
-    topics: ["Prompting","Structured output","Vector stores","RAG ×3","LLM evaluation","Tool calling","Agents","Prompt injection"], project: "An agentic application" },
+    topics: ["Prompting","Structured output","Vector stores","RAG","LLM evaluation","Tool calling","Agents","Prompt injection"], project: "An agentic application" },
   { n: "06", title: "Production and capstone", sub: "MLOps, LLMOps, and shipping the thing.", sessions: "9 sessions",
     topics: ["Docker","Serving","CI/CD","Model registry","Drift","LLMOps tracing","Caching & routing"], project: "Capstone — deployed, documented, defended" },
 ];
@@ -34,7 +34,7 @@ const PRE = [
   ["Data","SQL joins and aggregates. pandas for loading, cleaning and reshaping."],
   ["Web","HTTP verbs and status codes, REST, JSON. You have called and ideally built an API."],
   ["ML fundamentals","Train/test split, overfitting, a confusion matrix. You have trained at least one scikit-learn model."],
-  ["Experience","You have built and maintained something real. This assumes engineering judgement, not just syntax."],
+  ["Experience","You have built something real, even a university or personal project. This assumes you can write code, not just read it."],
 ];
 
 export default function Bootcamp() {

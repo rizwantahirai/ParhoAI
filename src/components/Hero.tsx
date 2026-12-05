@@ -27,7 +27,7 @@ export default function Hero() {
         </p>
         <div className="mt-11 flex animate-rise flex-col gap-3 sm:flex-row [animation-delay:180ms]">
           <Link href="/apply" className="btn-bright">Apply for the next cohort</Link>
-          <Link href="#programs" className="btn-ghost-dark">Compare the three paths</Link>
+          <Link href="#programs" className="btn-ghost-dark">Compare the two paths</Link>
         </div>
 
         <dl className="mt-16 grid animate-rise grid-cols-2 gap-x-6 gap-y-9 border-t border-white/12 pt-10 sm:mt-20 lg:grid-cols-4 [animation-delay:240ms]">

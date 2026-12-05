@@ -80,7 +80,7 @@ export default function ApplyForm() {
       <div className="rounded-xl border border-jade bg-jade-soft p-8" role="status">
         <h2 className="font-serif text-2xl font-semibold">Application received.</h2>
         <p className="mt-3 max-w-[46ch] text-[15px] leading-relaxed text-slateink">
-          We read every one. You will hear back within three working days — including if we
+          We read every one. You will hear back within an hour — including if we
           think a different program is the better fit for you.
         </p>
         <button onClick={() => setState("idle")} className="btn-ghost mt-6">Send another</button>

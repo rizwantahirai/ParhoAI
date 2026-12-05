@@ -11,7 +11,7 @@ export default function CtaBand() {
           <h2 className="h2 max-w-[20ch] text-white">Next cohort starts {COHORT.starts}. Launch prices end with this cohort.</h2>
           <p className="mt-3 font-mono text-xs uppercase tracking-[0.1em] text-jade-bright">Apply by {COHORT.applyBy}</p>
           <p className="lede mt-4 max-w-[48ch] text-white/70">
-            Applications take ten minutes. We reply within three working days, either way — or just message us on WhatsApp.
+            Applications take ten minutes. We reply within an hour, either way — or just message us on WhatsApp.
           </p>
         </div>
         <div className="flex w-full flex-col gap-3 sm:w-auto sm:flex-row">

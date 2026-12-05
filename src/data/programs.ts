@@ -22,7 +22,7 @@ export const PROGRAMS: Program[] = [
     slug: "bootcamp", kicker: "Already code", name: "AI Engineering Bootcamp",
     tagline: "Three months from your first production model to a deployed agentic system.",
     duration: "3 months", sessions: "52 sessions", hours: "78 contact hours",
-    audience: "Working engineers who can already program and have trained a model.",
+    audience: "Students, graduates or working engineers who already program in Python and have trained a model.",
     bullets: [
       "Assumes Python, Git, SQL and basic ML — none of it is retaught",
       "Six modules, each opening with what it will not teach you",
@@ -50,7 +50,7 @@ export const FAQS = [
   { q: "What language are classes taught in?", a: "Urdu and English, mixed the way engineers in Pakistan actually work. Explanation and discussion happen in whichever makes the idea land fastest. All material, code, documentation and assignments are in English, because that is the language the job is in — and every technical term is taught in English from day one." },
   { q: "How much time does this take outside class?", a: "Six to eight hours a week for the diploma, eight to ten for the bootcamp. This is not optional. A student who does only the contact hours will finish the course and struggle in interviews — we say this before you enrol, not after." },
   { q: "Do I need a GPU?", a: "Not to start. Colab's free tier covers most of the teaching. The computer vision and fine-tuning modules need more, and we tell you exactly what to budget before those modules begin." },
-  { q: "Do you guarantee a job?", a: "No, and be careful with anyone who does. What we guarantee is a portfolio of deployed, documented projects you can defend in an interview, plus interview practice in the final module." },
+  { q: "Do you guarantee a job?", a: "No, and be careful with anyone who does. What we guarantee is a portfolio of deployed, documented projects you can defend in an interview, and you defend each one in front of the cohort first, which is the best interview practice there is." },
   { q: "Is there a certificate?", a: "Yes, but the portfolio is the qualification. Nobody has ever been hired on the strength of a certificate from a company they had not heard of." },
 ];
 
@@ -66,7 +66,7 @@ export const INSTRUCTORS: Instructor[] = [
     teaches: ["Machine learning", "Agentic AI", "MLOps"],
     exp: "6 years · ML & Data Science", prev: "VSBLTY · RootBlock Labs",
     edu: "MS Computing & Data Science, UMT · BEng (Hons), University of Bradford, UK",
-    bio: "Runs the machine-learning side — data pipelines, agentic AI and MLOps. Six years building and shipping computer-vision products at companies selling into that market.",
+    bio: "Runs the machine-learning side — data pipelines, agentic AI and MLOps. Six years building and shipping machine-learning and computer-vision products.",
     linkedin: "https://www.linkedin.com/in/rizwanbuilds/",
   },
   {
